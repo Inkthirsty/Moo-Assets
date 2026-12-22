@@ -31,8 +31,9 @@ h3 { font-size: 13px; margin: 22px 0 10px; color: var(--muted); text-transform: 
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: 12px; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px; display: flex; flex-direction: column; gap: 8px; }
 .card:hover { border-color: var(--accent); }
-.pic { display: grid; place-items: center; aspect-ratio: 1; background: var(--tile); border-radius: 10px; overflow: hidden; }
-.pic img { width: 100%; height: 100%; object-fit: contain; }
+.pic { position: relative; display: grid; place-items: center; aspect-ratio: 1; background: var(--tile); border-radius: 10px; overflow: hidden; }
+.pic img { position: absolute; inset: 6%; width: 88%; height: 88%; object-fit: contain; }
+.pic.tall img { inset: 0; width: 100%; height: 100%; }
 .pic.tall { aspect-ratio: 5 / 8; }
 .pic .none { color: var(--muted); font-size: 12px; }
 .label { font-size: 13px; font-weight: 650; text-align: center; line-height: 1.25; min-height: 2.5em; display: grid; place-items: center; }
